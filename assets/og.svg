@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0a0a0c"/>
+  <ellipse cx="600" cy="-80" rx="700" ry="300" fill="#f5c264" opacity="0.08"/>
+  <rect x="80" y="210" width="72" height="72" rx="18" fill="none" stroke="#f5c264" stroke-width="4"/>
+  <text x="116" y="262" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#f5c264" text-anchor="middle">4</text>
+  <text x="80" y="380" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="700" fill="#ffffff">4dtlia</text>
+  <text x="82" y="440" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#9ca3af">Autonomous Creative Studio · Multi-Brand Web Network</text>
+  <rect x="80" y="500" width="420" height="3" rx="1.5" fill="#f5c264" opacity="0.6"/>
+  <text x="82" y="545" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#6b7280">4dtlia.pages.dev</text>
+</svg>

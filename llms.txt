@@ -1,0 +1,15 @@
+# 4dtlia
+
+> 4dtlia is an independent creative studio and a network of brand sites —
+> designed, built, and operated on the open web.
+
+## Brands
+
+- [Lumen](https://lumen-ia.pages.dev/): An independent publication on AI, software, and the autonomous web. (Live)
+- NOVA LAB: Coming soon.
+- NEXUS: Coming soon.
+
+## Studio
+
+- GitHub: https://github.com/4dtlia
+- Site: https://4dtlia.pages.dev/

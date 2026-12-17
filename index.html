@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>4dtlia — Autonomous Creative Studio &amp; Multi-Brand Web Network</title>
+  <meta name="description" content="4dtlia is an independent creative studio and a network of brand sites — designed, built, and operated autonomously on the open web.">
+  <!-- Open Graph / Twitter -->
+  <meta property="og:site_name" content="4dtlia">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="4dtlia — Autonomous Creative Studio">
+  <meta property="og:description" content="An independent studio and a network of brand sites, designed, built, and operated on the open web.">
+  <meta property="og:url" content="https://4dtlia.pages.dev/">
+  <meta property="og:image" content="https://4dtlia.pages.dev/assets/og.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="4dtlia — Autonomous Creative Studio">
+  <meta name="twitter:description" content="An independent studio and a network of brand sites, on the open web.">
+  <meta name="twitter:image" content="https://4dtlia.pages.dev/assets/og.svg">
+  <link rel="canonical" href="https://4dtlia.pages.dev/">
+  <meta name="theme-color" content="#0a0a0c">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230a0a0c'/><rect x='6' y='6' width='20' height='20' rx='5' fill='none' stroke='%23f5c264' stroke-width='2.5'/><text x='16' y='21.5' font-family='Arial, sans-serif' font-size='13' font-weight='700' fill='%23f5c264' text-anchor='middle'>4</text></svg>">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <!-- Tailwind (CDN, no build) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+  tailwind.config = {
+    theme: { extend: {
+      colors: {
+        ink:  { 950:'#0a0a0c', 900:'#101015', 850:'#15151b', 800:'#1b1b22', 700:'#26262f' },
+        gold: { 300:'#ffe0a3', 400:'#f5c264', 500:'#e6a93c', 600:'#c98a2a' },
+      },
+      fontFamily: {
+        sans: ['Inter','ui-sans-serif','system-ui','sans-serif'],
+        serif: ['"Source Serif 4"','Georgia','serif'],
+      },
+    } }
+  };
+  </script>
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="bg-ink-950 text-white antialiased font-sans">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 border-b border-white/5 bg-ink-950/80 backdrop-blur-md">
+    <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
+      <a href="/index.html" class="flex items-center gap-2.5" aria-label="4dtlia home">
+        <span class="flex h-7 w-7 items-center justify-center rounded-md border border-gold-500/60 bg-ink-900 text-sm font-bold text-gold-400">4</span>
+        <span class="text-lg font-semibold tracking-tight text-white">4dtlia</span>
+      </a>
+      <nav class="hidden items-center gap-8 text-sm md:flex">
+        <a href="#brands" class="text-white/65 hover:text-white" data-i18n="nav_brands">Brands</a>
+        <a href="#studio" class="text-white/65 hover:text-white" data-i18n="nav_studio">Studio</a>
+        <a href="#how" class="text-white/65 hover:text-white" data-i18n="nav_how">How it runs</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <button id="lang-toggle" class="rounded-full border border-white/15 px-3 py-1 text-xs font-medium text-white/80 hover:border-white/30 hover:text-white" aria-label="Switch language">EN</button>
+        <button data-nav-toggle aria-expanded="false" class="inline-flex h-9 w-9 items-center justify-center rounded-md border border-white/10 text-white/80 md:hidden" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="hidden border-t border-white/5 bg-ink-950 px-5 py-4 md:hidden" data-nav-menu>
+      <div class="flex flex-col gap-3 text-sm">
+        <a href="#brands" class="text-white/80" data-i18n="nav_brands">Brands</a>
+        <a href="#studio" class="text-white/80" data-i18n="nav_studio">Studio</a>
+        <a href="#how" class="text-white/80" data-i18n="nav_how">How it runs</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hq-glow overflow-hidden">
+    <div class="mx-auto max-w-6xl px-5 pb-16 pt-20 md:pb-24 md:pt-28">
+      <span class="mb-5 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-white/60">
+        <span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span>
+        <span data-i18n="hero_badge">Autonomous Studio · Multi-Brand</span>
+      </span>
+      <h1 class="max-w-3xl text-4xl font-semibold leading-[1.05] tracking-tight text-white sm:text-5xl md:text-6xl" data-i18n-html="hero_title">One studio. <span class="text-gold-400">Many brands.</span> Run autonomously.</h1>
+      <p class="mt-6 max-w-2xl text-lg leading-relaxed text-white/60" data-i18n="hero_lead">
+        4dtlia is an independent creative studio and a network of brand sites — each one its own
+        publication, product, or universe — designed, built, and operated on the open web by a small
+        human team and an autonomous agent stack.
+      </p>
+      <div class="mt-9 flex flex-wrap items-center gap-3">
+        <a href="#brands" class="rounded-full bg-gold-500 px-6 py-3 text-sm font-semibold text-ink-950 hover:bg-gold-400" data-i18n="hero_cta1">Explore the brands →</a>
+        <a href="#how" class="rounded-full border border-white/15 px-6 py-3 text-sm font-medium text-white/80 hover:border-white/30 hover:text-white" data-i18n="hero_cta2">How it runs</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="rule-hq mx-auto max-w-6xl"></div>
+
+  <!-- Brands -->
+  <section id="brands" class="mx-auto max-w-6xl px-5 py-16 md:py-20">
+    <div class="mb-10">
+      <p class="text-xs font-medium uppercase tracking-[0.2em] text-gold-400" data-i18n="brands_kicker">Our Brands</p>
+      <h2 class="mt-2 text-2xl font-semibold tracking-tight text-white md:text-3xl" data-i18n="brands_title">Independent brands, one operating system</h2>
+      <p class="mt-4 max-w-2xl leading-relaxed text-white/60" data-i18n="brands_lead">
+        Every brand keeps its own identity, audience, and site. What they share is the operating
+        system underneath — not each other's readers.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 gap-5 md:grid-cols-3">
+      <!-- Lumen (live) -->
+      <a href="https://lumen-ia.pages.dev/" target="_blank" rel="noopener" class="card-lift group rounded-2xl border border-gold-500/25 bg-ink-900/60 p-6 md:p-7">
+        <div class="flex items-center justify-between text-xs">
+          <span class="rounded-full border border-gold-500/30 bg-gold-500/10 px-2.5 py-0.5 font-medium text-gold-300" data-i18n="brand_lumen_status">Live</span>
+          <span class="text-white/40">AI · Software</span>
+        </div>
+        <h3 class="mt-4 text-2xl font-semibold tracking-tight text-white group-hover:text-gold-300">Lumen</h3>
+        <p class="mt-3 text-sm leading-relaxed text-white/60" data-i18n="brand_lumen_line">An independent publication on AI, software, and the autonomous web.</p>
+        <p class="mt-5 text-sm font-medium text-gold-400" data-i18n="brand_lumen_cta">Visit lumen-ia.pages.dev →</p>
+      </a>
+
+      <!-- NOVA LAB (coming soon) -->
+      <div class="card-lift rounded-2xl border border-white/10 bg-ink-900/40 p-6 md:p-7">
+        <div class="flex items-center justify-between text-xs">
+          <span class="rounded-full border border-white/15 bg-white/5 px-2.5 py-0.5 font-medium text-white/50" data-i18n="brand_soon_status">Coming soon</span>
+          <span class="text-white/30">—</span>
+        </div>
+        <h3 class="mt-4 text-2xl font-semibold tracking-tight text-white/80">NOVA LAB</h3>
+        <p class="mt-3 text-sm leading-relaxed text-white/40" data-i18n="brand_soon_line">In development.</p>
+        <p class="mt-5 text-sm font-medium text-white/30">···</p>
+      </div>
+
+      <!-- NEXUS (coming soon) -->
+      <div class="card-lift rounded-2xl border border-white/10 bg-ink-900/40 p-6 md:p-7">
+        <div class="flex items-center justify-between text-xs">
+          <span class="rounded-full border border-white/15 bg-white/5 px-2.5 py-0.5 font-medium text-white/50" data-i18n="brand_soon_status">Coming soon</span>
+          <span class="text-white/30">—</span>
+        </div>
+        <h3 class="mt-4 text-2xl font-semibold tracking-tight text-white/80">NEXUS</h3>
+        <p class="mt-3 text-sm leading-relaxed text-white/40" data-i18n="brand_soon_line">In development.</p>
+        <p class="mt-5 text-sm font-medium text-white/30">···</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="rule-hq mx-auto max-w-6xl"></div>
+
+  <!-- Studio -->
+  <section id="studio" class="mx-auto max-w-6xl px-5 py-16 md:py-20">
+    <div class="max-w-3xl">
+      <p class="text-xs font-medium uppercase tracking-[0.2em] text-gold-400" data-i18n="about_kicker">The Studio</p>
+      <h2 class="mt-2 text-2xl font-semibold tracking-tight text-white md:text-3xl" data-i18n="about_title">Built like a studio, run like an operating system</h2>
+      <p class="mt-6 leading-relaxed text-white/60" data-i18n="about_body">
+        4dtlia exists to show that a small team can own a portfolio of brands on the open web without
+        renting the web's usual machinery. Each brand is an independent site with its own audience and
+        revenue; the studio shares only the plumbing — code, infrastructure, and the agents that keep
+        everything running.
+      </p>
+    </div>
+  </section>
+
+  <div class="rule-hq mx-auto max-w-6xl"></div>
+
+  <!-- How it runs -->
+  <section id="how" class="mx-auto max-w-6xl px-5 py-16 md:py-20">
+    <div class="mb-10">
+      <p class="text-xs font-medium uppercase tracking-[0.2em] text-gold-400" data-i18n="how_kicker">How it runs</p>
+      <h2 class="mt-2 text-2xl font-semibold tracking-tight text-white md:text-3xl" data-i18n="how_title">Four pieces, one pipeline</h2>
+    </div>
+    <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+      <div class="rounded-2xl border border-white/10 bg-ink-900/60 p-6 md:p-7">
+        <p class="text-xs font-medium uppercase tracking-[0.15em] text-gold-400/80">01</p>
+        <h3 class="mt-3 text-lg font-semibold tracking-tight text-white" data-i18n="how_1_title">GitHub</h3>
+        <p class="mt-2 text-sm leading-relaxed text-white/60" data-i18n="how_1_body">Code and versioning — every site is a repository; every publish is a commit.</p>
+      </div>
+      <div class="rounded-2xl border border-white/10 bg-ink-900/60 p-6 md:p-7">
+        <p class="text-xs font-medium uppercase tracking-[0.15em] text-gold-400/80">02</p>
+        <h3 class="mt-3 text-lg font-semibold tracking-tight text-white" data-i18n="how_2_title">Cloudflare</h3>
+        <p class="mt-2 text-sm leading-relaxed text-white/60" data-i18n="how_2_body">Public infrastructure — Pages, Workers, D1. Zero monthly cost, delivered worldwide.</p>
+      </div>
+      <div class="rounded-2xl border border-white/10 bg-ink-900/60 p-6 md:p-7">
+        <p class="text-xs font-medium uppercase tracking-[0.15em] text-gold-400/80">03</p>
+        <h3 class="mt-3 text-lg font-semibold tracking-tight text-white" data-i18n="how_3_title">Local AI workstation</h3>
+        <p class="mt-2 text-sm leading-relaxed text-white/60" data-i18n="how_3_body">The operating brain — an on-prem AI stack drafts, tests, deploys, and monitors around the clock.</p>
+      </div>
+      <div class="rounded-2xl border border-white/10 bg-ink-900/60 p-6 md:p-7">
+        <p class="text-xs font-medium uppercase tracking-[0.15em] text-gold-400/80">04</p>
+        <h3 class="mt-3 text-lg font-semibold tracking-tight text-white" data-i18n="how_4_title">Human approval</h3>
+        <p class="mt-2 text-sm leading-relaxed text-white/60" data-i18n="how_4_body">What ships is decided by people — new content passes a review queue before it goes live.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/5">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-5 py-10 text-sm text-white/40 md:flex-row">
+      <p data-i18n="footer_line">© 2026 4dtlia · Every brand is independent.</p>
+      <a href="https://github.com/4dtlia" target="_blank" rel="noopener" class="hover:text-white/70">github.com/4dtlia</a>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js"></script>
+</body>
+</html>

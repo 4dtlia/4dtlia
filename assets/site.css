@@ -1,0 +1,31 @@
+/* 4dtlia HQ — shared styles (mirrors brand-lumen) */
+
+.hq-glow {
+  position: relative;
+}
+.hq-glow::before {
+  content: "";
+  position: absolute;
+  inset: -40% 20% auto 20%;
+  height: 60%;
+  background: radial-gradient(ellipse at center, rgba(245, 194, 100, 0.14), transparent 70%);
+  pointer-events: none;
+}
+
+.rule-hq {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(245, 194, 100, 0.25), transparent);
+}
+
+.card-lift {
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.card-lift:hover {
+  transform: translateY(-3px);
+  border-color: rgba(245, 194, 100, 0.35);
+  box-shadow: 0 12px 40px -12px rgba(245, 194, 100, 0.12);
+}
+
+html {
+  scroll-behavior: smooth;
+}
